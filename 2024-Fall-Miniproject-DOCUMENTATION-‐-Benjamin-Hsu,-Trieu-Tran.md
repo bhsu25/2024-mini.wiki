@@ -27,3 +27,6 @@ Then, the user can play the game, an example shown [here](https://drive.google.c
 You can find the uploaded scores here and verify them with the score ID [here](https://drive.google.com/file/d/125hrPp26YdCGX9RmVv9rX2D9GJYoKOlW/view?usp=sharing)
 
 ## Issues & Debugging
+We encountered two big issues while developing this project. We had issues with missing dependencies when we were trying to test network features on the Pico. Even after trying to manually install these libraries using the 'pip' command, it still was not working. We eventually tried reinstalling the micropython pico firmware. This led to us finding out that we had installed the firmware for the regular Pico instead of the Pico W which had wireless support. Our code's network functions worked smoothly after installing the correct firmware.
+
+The second issue was the question of how to let a user login with their google account. We weren't able to install the google authentication packages through Thonny onto the Pico due to some unknown error. We chose to create a separate python script to handle authentication to verify the user before being able to play the game.
