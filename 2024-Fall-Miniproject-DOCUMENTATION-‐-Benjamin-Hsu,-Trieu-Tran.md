@@ -18,7 +18,7 @@ establish a WLAN connection so the Pico can access the internet. We use the
 
 When a player completes a game, the score as well as the signed in user email is
 posted to the database. This score can be accessed with our authentication
-script.
+script [here](https://github.com/bhsu25/2024-mini/blob/main/assignment/identification.py).
 
 This authentication python script essentially ensures that the specified two users (or more) are allowed to login. This script prompts the user to login through gmail, then uploads the email used to sign in to firebase, which is later used to verify the user playing on the Pico W. The full video of the authentication process is shown [here](https://drive.google.com/file/d/1hwo9WUEJ-n46bZltFIp5oXiXSKgYYkix/view?usp=sharing)
  
