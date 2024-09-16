@@ -3,7 +3,7 @@
 After setting up our environments and the Pico itself, we completed the three
 exercises as requested.
 
-## DESIGN
+# DESIGN
 
 For the cloud portion of our miniproject, we decided to use the exercise_game
 button press game as our main program that will send and receive data from the
