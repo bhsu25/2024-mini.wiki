@@ -20,6 +20,8 @@ When a player completes a game, the score as well as the signed in user email is
 posted to the database. This score can be accessed with our authentication
 script.
 
-This authentication python script . . .
+This authentication python script essentially ensures that the specified two users (or more) are allowed to login. This script prompts the user to login through gmail, then uploads the email used to sign in to firebase, which is later used to verify the user playing on the Pico W. The full video of the authentication process is shown [here](https://drive.google.com/file/d/1hwo9WUEJ-n46bZltFIp5oXiXSKgYYkix/view?usp=sharing)
+ 
+Then, the user can play the game, an example shown [here](https://drive.google.com/file/d/1wVIZT8Bexg3TwemzR8SXbL_KcAGn_M1i/view?usp=sharing). 
 
-[here](https://drive.google.com/file/d/125hrPp26YdCGX9RmVv9rX2D9GJYoKOlW/view?usp=sharing)
+You can find the uploaded scores here and verify them with the score ID [here](https://drive.google.com/file/d/125hrPp26YdCGX9RmVv9rX2D9GJYoKOlW/view?usp=sharing)
