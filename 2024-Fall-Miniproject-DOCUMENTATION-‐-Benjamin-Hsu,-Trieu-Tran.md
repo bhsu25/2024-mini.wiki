@@ -18,7 +18,7 @@ establish a WLAN connection so the Pico can access the internet. We use the
 
 When a player completes a game, the score as well as the signed in user email is
 posted to the database. This score can be accessed with our authentication
-script [here](https://github.com/bhsu25/2024-mini/blob/main/assignment/identification.py). This script authenticates a user with Google OAuth using provided client secrets, verifies if the user's email is authorized, and then fetches and displays data related to that user from a Firebase Realtime Database. It also uploads the user's email to the database and searches for and displays any score data associated with the user. The full video of the authentication process is shown [here](https://drive.google.com/file/d/1hwo9WUEJ-n46bZltFIp5oXiXSKgYYkix/view?usp=sharing)
+script [here](https://github.com/bhsu25/2024-mini/blob/main/assignment/identification.py). This script authenticates a user with Google OAuth using provided client secrets which are currently stored on our local machines, verifies if the user's email is authorized, and then fetches and displays data related to that user from a Firebase Realtime Database. It also uploads the user's email to the database and searches for and displays any score data associated with the user. The full video of the authentication process is shown [here](https://drive.google.com/file/d/1hwo9WUEJ-n46bZltFIp5oXiXSKgYYkix/view?usp=sharing)
  
 Then, the user can play the game, an example shown [here](https://drive.google.com/file/d/1wVIZT8Bexg3TwemzR8SXbL_KcAGn_M1i/view?usp=sharing). 
 
