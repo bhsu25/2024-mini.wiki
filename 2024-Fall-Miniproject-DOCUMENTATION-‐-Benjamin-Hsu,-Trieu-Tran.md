@@ -25,3 +25,5 @@ This authentication python script essentially ensures that the specified two use
 Then, the user can play the game, an example shown [here](https://drive.google.com/file/d/1wVIZT8Bexg3TwemzR8SXbL_KcAGn_M1i/view?usp=sharing). 
 
 You can find the uploaded scores here and verify them with the score ID [here](https://drive.google.com/file/d/125hrPp26YdCGX9RmVv9rX2D9GJYoKOlW/view?usp=sharing)
+
+## Issues & Debugging
