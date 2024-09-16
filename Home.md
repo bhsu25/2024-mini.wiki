@@ -1,4 +1,4 @@
-### 2024 Fall Miniproject DOCUMENTATION
+# 2024 Fall Miniproject DOCUMENTATION
 
 After setting up our environments and the Pico itself, we completed the three
 exercises as requested.
